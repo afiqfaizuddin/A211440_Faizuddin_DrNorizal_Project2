@@ -66,15 +66,3 @@ ui/theme/                  Colours, typography and theme
 
 - Recycling centres and distances are sample data. The nearest centre card on Home is also fixed.
 - Data is kept in memory only, so it is lost when the app process ends.
-
-These are addressed in part by Project 2, which adds GPS, live centre data and local storage.
-
-## Author
-
-**Faizuddin Afiq bin Mohd Shah** (A211440)
-Programme: TTTM2213
-Instructor: Dr. Norizal
-
-## AI Assistance Acknowledgement
-
-AI tools, including ChatGPT and Claude, were used to help with programming concepts, troubleshooting, implementation and documentation. All implementations were reviewed and tested as part of the development process.
